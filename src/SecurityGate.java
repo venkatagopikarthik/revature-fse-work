@@ -10,9 +10,10 @@ public class SecurityGate {
        int passengerAge=sc.nextInt();
         System.out.println("baggage weight: ");
        double passengerBaggageWeight=sc.nextDouble();
-        System.out.println("boarding pass available: ");
+        System.out.println("boarding pass available? : ");
        boolean hasBoardingPass=sc.nextBoolean();
        char gender=sc.next().charAt(0);
+
         System.out.println("proccesing Passenger"+passengerName);
         System.out.println("checking baggage weight:"+passengerBaggageWeight+" kg");
         System.out.println("passenger: "+passengerName+" is allowed "+hasBoardingPass);
